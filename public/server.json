@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.socraticstatic/micah-boswell",
   "title": "Micah Boswell",
-  "description": "Facts about Micah Boswell, product design leader in Dallas, Texas: work, writing, poems, photography, mentoring, verified profiles.",
+  "description": "Facts about Micah Boswell, product design leader in Dallas: work, writing, photography, profiles.",
   "version": "1.0.0",
   "websiteUrl": "https://micah-boswell-mcp.vercel.app/",
   "repository": {
