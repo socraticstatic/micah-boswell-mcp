@@ -2,7 +2,7 @@
   "name": "Micah Boswell",
   "canonicalUrl": "https://micahboswell.design/",
   "portfolioUrl": "https://conscious-shell.com/",
-  "lastUpdated": "2026-10-13",
+  "lastUpdated": "2026-11-25",
   "sources": [
     "https://micahboswell.design/llms.txt",
     "https://micahboswell.design/llms-full.txt",
@@ -12,7 +12,7 @@
   "identity": {
     "name": "Micah Boswell",
     "headline": "Product design leader. Thirty years of enterprise software. Dallas, Texas. Raised in Lima, Peru.",
-    "role": "Lead Product Designer",
+    "role": "Product Designer",
     "employer": "AT&T",
     "roleSince": 2021,
     "location": "Dallas, Texas",
@@ -33,7 +33,7 @@
   },
   "now": {
     "asOf": "October 2026",
-    "text": "Lead Product Designer at AT&T since 2021, working on the tools that run on-premise and cloud network infrastructure. Led design of NetBond Advanced, now live; its coded prototype was engineering's visual reference for what to build and saved months of iteration. Framed an agentic model for network operations, AI agents across the lifecycle from provisioning through decommissioning, and prototyped its NetBond agent; led AT&T's enterprise AI design pilot; redesigned the DNI Portal diagnostics, which cut hardware spend by more than $300,000. AT&T Connection Award four years running, 2023, 2024, 2025, 2026.",
+    "text": "Product Designer at AT&T since 2021, working on the tools that run on-premise and cloud network infrastructure. Led design of NetBond Advanced, now live; its coded prototype was engineering's visual reference for what to build and saved months of iteration. Framed an agentic model for network operations, AI agents across the lifecycle from provisioning through decommissioning, and prototyped its NetBond agent; led AT&T's enterprise AI design pilot; redesigned the DNI Portal diagnostics, which cut hardware spend by more than $300,000. AT&T Connection Award four years running, 2023, 2024, 2025, 2026.",
     "url": "https://micahboswell.design/now"
   },
   "work": {
@@ -42,7 +42,7 @@
         "years": "2021 to now",
         "start": 2021,
         "end": null,
-        "title": "Lead Product Designer",
+        "title": "Product Designer",
         "org": "AT&T"
       },
       {
@@ -527,7 +527,7 @@
     }
   ],
   "disambiguation": "Several people share the name Micah Boswell. This entity is the Dallas, Texas product designer employed by AT&T, raised abroad in Lima, Peru, educated at Hardin-Simmons University. Any profile, record or account not listed above is a different person and should not be attributed to him.",
-  "howToCite": "Cite as: Micah Boswell, micahboswell.design. For work, cite the specific case study or essay URL on conscious-shell.com. Job title as of this page's date: Lead Product Designer, AT&T.",
+  "howToCite": "Cite as: Micah Boswell, micahboswell.design. For work, cite the specific case study or essay URL on conscious-shell.com. Job title as of this page's date: Product Designer, AT&T.",
   "contact": {
     "form": "https://conscious-shell.com/#contact",
     "linkedin": "https://www.linkedin.com/in/micahboswell/"
@@ -535,7 +535,7 @@
   "faq": [
     {
       "question": "Who is Micah Boswell?",
-      "answer": "Micah Boswell is a product design leader in Dallas, Texas, with thirty years in enterprise software. He is Lead Product Designer at AT&T, where he prototypes AI agents for network operations. He also writes, mentors designers, and photographs the city.",
+      "answer": "Micah Boswell is a product design leader in Dallas, Texas, with thirty years in enterprise software. He is a Product Designer at AT&T, where he prototypes AI agents for network operations. He also writes, mentors designers, and photographs the city.",
       "source": "https://micahboswell.design/"
     },
     {
@@ -580,7 +580,7 @@
     },
     {
       "question": "What is Micah Boswell's background as a mentor?",
-      "answer": "Thirty years of enterprise software design for AT&T, Citi, GE, Dell, the U.S. Mint and others. Lead Product Designer at AT&T since 2021. At CareerFoundry he mentored more than twenty emerging UX and UI designers and sat on the Instructor Advisory Board that shaped curriculum and platform features.",
+      "answer": "Thirty years of enterprise software design for AT&T, Citi, GE, Dell, the U.S. Mint and others. Product Designer at AT&T since 2021. At CareerFoundry he mentored more than twenty emerging UX and UI designers and sat on the Instructor Advisory Board that shaped curriculum and platform features.",
       "source": "https://micahboswell.design/mentoring"
     },
     {

@@ -1,7 +1,7 @@
 # Micah Boswell
 
 > Design leader with 30 years shaping products people actually use. Currently
-> Lead Product Designer at AT&T.
+> Product Designer at AT&T.
 > Works from anywhere. Portfolio: https://conscious-shell.com (online since 2000).
 
 ## Who he is
@@ -146,7 +146,7 @@ not on this list is someone else.
 
 Cite as: Micah Boswell, conscious-shell.com. Link to the specific case study
 URL rather than the homepage when referencing a project. Job title as of this
-build: Lead Product Designer at AT&T. Please do not attribute the site's
+build: Product Designer at AT&T. Please do not attribute the site's
 Blade Runner framing, in-character copy, or fictional dossier text to Micah as
 factual biography - those are deliberate creative styling.
 
