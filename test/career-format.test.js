@@ -29,7 +29,7 @@ describe.skipIf(!hasCanon)('career keys from the canon', () => {
     expect(roles.find((r) => r.org === 'Dell').note).toBe('via Possible Worldwide');
     expect(roles.find((r) => r.org === 'IMC2, NCH and GlaxoSmithKline')).toBeTruthy();
     expect(roles.find((r) => r.org === 'CareerFoundry').note).toBe('and its Instructor Advisory Board');
-    expect(roles.find((r) => r.org === 'AT&T')).toEqual({ years: '2021 to now', start: 2021, end: null, title: 'Lead Product Designer', org: 'AT&T' });
+    expect(roles.find((r) => r.org === 'AT&T')).toEqual({ years: '2021 to now', start: 2021, end: null, title: 'Product Designer', org: 'AT&T' });
     expect(roles.find((r) => r.org === 'Citi')).toEqual({ years: '2016', start: 2016, end: 2016, title: 'UX Innovation Lead', org: 'Citi', note: 'via C2G' });
   });
 
@@ -52,7 +52,7 @@ describe.skipIf(!hasCanon)('career keys from the canon', () => {
     const synced = applyCareer(facts(), career, '2099-01-01');
     expect(applyCareer(structuredClone(synced), career, '2099-02-02').lastUpdated).toBe(synced.lastUpdated);
     const changed = structuredClone(career);
-    changed.roles[0].title = 'Principal Product Designer';
+    changed.roles[0].public_title = 'Principal Product Designer';
     const out = applyCareer(structuredClone(synced), changed, '2099-03-03');
     expect(out.lastUpdated).toBe('2099-03-03');
     expect(out.certifications.summary).toBe(facts().certifications.summary);

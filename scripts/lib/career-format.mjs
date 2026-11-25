@@ -7,13 +7,14 @@ const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 
 const year = (v) => Number(String(v).slice(0, 4));
 const joinAnd = (items) => (items.length < 2 ? items.join('') : `${items.slice(0, -1).join(', ')} and ${items.at(-1)}`);
 
+// public_title, when a role has one, is the title outside resumes (Micah 2026-11-25).
 function roleEntry(r) {
   const [, name, via] = /^(.*?)(?: \(via (.*)\))?$/.exec(r.company);
   const start = year(r.start);
   const end = r.end == null ? null : year(r.end);
   const years = end == null ? `${start} to now` : start === end ? `${start}` : `${start} to ${end}`;
   const note = [via && `via ${via}`, r.note?.en].filter(Boolean).join(', ');
-  return { years, start, end, title: r.title, org: joinAnd(name.split(', ')), ...(note ? { note } : {}) };
+  return { years, start, end, title: r.public_title ?? r.title, org: joinAnd(name.split(', ')), ...(note ? { note } : {}) };
 }
 
 export function mcpCareer(career) {
