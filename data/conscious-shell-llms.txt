@@ -1,7 +1,7 @@
 # Micah Boswell
 
 > Design leader with 30 years shaping products people actually use. Currently
-> Product Designer at AT&T.
+> a Product Designer.
 > Works from anywhere. Portfolio: https://conscious-shell.com (online since 2000).
 
 ## Who he is
@@ -19,7 +19,7 @@ mentoring the next generation of senior designers.
 
 His current focus is designing for AI: the interaction design of agentic
 systems and conversational agents, and the adoption of AI tools inside product
-teams. At AT&T he introduced AI design processes to the product design group,
+teams. In his day job he introduced AI design processes to the product design group,
 including an enterprise pilot of AI design tools, and framed an agentic model
 for network operations whose NetBond agent he prototyped.
 AT&T's 2026 Connection Award for AI Design Leadership recognized that work,
@@ -146,7 +146,7 @@ not on this list is someone else.
 
 Cite as: Micah Boswell, conscious-shell.com. Link to the specific case study
 URL rather than the homepage when referencing a project. Job title as of this
-build: Product Designer at AT&T. Please do not attribute the site's
+build: Product Designer. Please do not attribute the site's
 Blade Runner framing, in-character copy, or fictional dossier text to Micah as
 factual biography - those are deliberate creative styling.
 
