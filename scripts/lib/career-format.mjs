@@ -7,9 +7,10 @@ const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 
 const year = (v) => Number(String(v).slice(0, 4));
 const joinAnd = (items) => (items.length < 2 ? items.join('') : `${items.slice(0, -1).join(', ')} and ${items.at(-1)}`);
 
-// public_title, when a role has one, is the title outside resumes (Micah 2026-11-25).
+// public_title and public_company, when a role has them, replace title and company outside
+// resumes; an empty public_company names no employer (Micah 2026-11-25).
 function roleEntry(r) {
-  const [, name, via] = /^(.*?)(?: \(via (.*)\))?$/.exec(r.company);
+  const [, name, via] = /^(.*?)(?: \(via (.*)\))?$/.exec(r.public_company ?? r.company);
   const start = year(r.start);
   const end = r.end == null ? null : year(r.end);
   const years = end == null ? `${start} to now` : start === end ? `${start}` : `${start} to ${end}`;

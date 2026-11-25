@@ -29,7 +29,7 @@ describe.skipIf(!hasCanon)('career keys from the canon', () => {
     expect(roles.find((r) => r.org === 'Dell').note).toBe('via Possible Worldwide');
     expect(roles.find((r) => r.org === 'IMC2, NCH and GlaxoSmithKline')).toBeTruthy();
     expect(roles.find((r) => r.org === 'CareerFoundry').note).toBe('and its Instructor Advisory Board');
-    expect(roles.find((r) => r.org === 'AT&T')).toEqual({ years: '2021 to now', start: 2021, end: null, title: 'Product Designer', org: 'AT&T' });
+    expect(roles.find((r) => r.start === 2021 && r.end === null && r.title === 'Product Designer')).toEqual({ years: '2021 to now', start: 2021, end: null, title: 'Product Designer', org: '' });
     expect(roles.find((r) => r.org === 'Citi')).toEqual({ years: '2016', start: 2016, end: 2016, title: 'UX Innovation Lead', org: 'Citi', note: 'via C2G' });
   });
 
