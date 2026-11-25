@@ -109,6 +109,7 @@ Case studies: https://conscious-shell.com/#work
 - https://penpaperandink.app/about
 - https://gpsail.net/
 - https://familyroots.center/
+- https://socraticstatic.github.io/resume/
 
 ## For agents and data
 
