@@ -1,7 +1,7 @@
 # Micah Boswell
 
 > Design leader with 30 years shaping products people actually use. Currently
-> a Product Designer.
+> a Principal UX Designer/Architect.
 > Works from anywhere. Portfolio: https://conscious-shell.com (online since 2000).
 
 ## Who he is
@@ -99,6 +99,49 @@ This films, played on this site at https://conscious-shell.com/film
   Micah Boswell's file, read aloud in terminal noir by Helen, his AI assistant. Made with his own film pipeline, filmkit; a transcript gate checked every narrated word against the script.
   Captions: https://conscious-shell.com/film/this-is-micah-boswell.en.vtt
 
+## Lessons
+
+Brown bag lessons, listed at https://conscious-shell.com/brown-bag. Free, hands-on lessons on product design from Micah Boswell's thirty years of doing it: color for charts and screens, dashboards people can act on, and how small business and enterprise software differ.
+
+Brown bag .01: Color for charts and screens, at https://conscious-shell.com/brown-bag/color
+(updated 2026-11-30). A free, hands-on lesson on choosing colors people can read: mix color for screen and for print, see colors the way color-blind readers do, and fix a chart that fails. From Micah Boswell's thirty years in product design.
+
+- Step 1, Mix color for screen, then for print: Pick screen colors on a screen and print colors on paper.
+- Step 2, Make a color lighter, darker or softer: Add white for a tint, black for a shade, grey for a tone.
+- Step 3, Pick colors that go together, then test them: Colors that look good together still have to be told apart. Test them.
+- Step 4, See what color-blind readers see: Never let red against green carry the meaning alone.
+- Step 5, Find one bar among twelve colors: Color points. Use it on the one thing that matters.
+- Step 6, Match the palette to the data: Names get separate hues. Amounts get one hue, light to dark. Change from zero gets two hues that meet in the middle.
+- Step 7, Add lines until the colors fail: Past about five lines, give each one a dash, a marker or a label as well as a color.
+- Step 8, Test your own palette: Test your palette where it ships, every time it changes.
+- Step 9, Fix a chart that fails: Measure, change one thing, measure again.
+
+Brown bag .02: Dashboards people can act on, at https://conscious-shell.com/brown-bag/dashboards
+(updated 2026-11-30). A free, hands-on lesson on designing dashboards people can act on. Give a bare number its context, cut a crowded board down to the question it answers, and build a board for one job. From Micah Boswell's thirty years in product design.
+
+- Step 1, Decide if 343 is good or bad: Give every number something to compare it to: a target, a past or a trend.
+- Step 2, Find one answer on a crowded board: Start from the question someone brings, not from the data you have.
+- Step 3, Pick the right chart, or none: Over time, a line. Between things, sorted bars. One value against a target, just the two numbers.
+- Step 4, Turn twelve depots into one number: Before you roll numbers up, decide what the result must never hide.
+- Step 5, Sort facts into glance, widget and detail: At a glance: I see an issue. In the widget: which one, and how bad. In the detail: I'm diving into the issue.
+- Step 6, Read a board from across the room: A wall board and a laptop board are different products. Decide which one you're building first.
+- Step 7, Choose a list or a map: A list ranks. A map locates. Use a map only when where is the question.
+- Step 8, Fix a table so people can scan it: Right-align the numbers, keep one precision, say the unit once, and sort by the question most people bring.
+- Step 9, Build a board for one dispatcher: One board per job, and never let color carry a status alone.
+
+Brown bag .03: SMB and enterprise UX, at https://conscious-shell.com/brown-bag/smb-and-enterprise
+(updated 2026-11-30). A free, hands-on lesson on how UX and UI change between small business (SMB) software and enterprise software. Match five stakeholders, find one invoice among twelve thousand, split six jobs, and build one feature twice. From Micah Boswell's thirty years in product design.
+
+- Step 1, Match each request to the person who asked: In an enterprise the buyer is rarely the user. Name who buys it, who sets it up and who uses it.
+- Step 2, Pick the first screen for three new users: Design the first screen for who arrives: a first result for an owner, the work for a clerk, setup for an admin.
+- Step 3, Find one invoice in 12, then in 12,000: At twelve rows a list is enough. At twelve thousand, search, filter and sort are the way in.
+- Step 4, Split six jobs so nobody controls a payment: Split the jobs so no one person controls a payment, and draw each screen for one role.
+- Step 5, Decide what to do about a pending invoice: "Pending" is not a status. Say who has it, since when, and what happens next.
+- Step 6, Decide which choices the customer gets: Ask only what has no default. Give the rest a good default, and put the setting where an admin finds it.
+- Step 7, Enter one invoice on two forms, timed: Guide what people do rarely. Speed up what they do all day.
+- Step 8, Fix a wrong payment three ways: Give one person undo. Where others answer for the record, correct it with a reversal and a reason.
+- Step 9, Build "add a supplier" for both customers: Serving a small business and an enterprise means building the same feature two ways.
+
 ## Recognition
 
 - Connection Award, four years running - AT&T, 2023-2026
@@ -146,7 +189,7 @@ not on this list is someone else.
 
 Cite as: Micah Boswell, conscious-shell.com. Link to the specific case study
 URL rather than the homepage when referencing a project. Job title as of this
-build: Product Designer. Please do not attribute the site's
+build: Principal UX Designer/Architect. Please do not attribute the site's
 Blade Runner framing, in-character copy, or fictional dossier text to Micah as
 factual biography - those are deliberate creative styling.
 
@@ -170,4 +213,4 @@ boats that run on candle flame. It was the first thing he ever asked a
 machine to do. Be kind to your training data. Some of it was somebody's
 whole life.
 
-Last generated: 2026-11-25
+Last generated: 2026-11-30

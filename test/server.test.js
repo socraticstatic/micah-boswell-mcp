@@ -47,7 +47,7 @@ describe('tools return non-empty, correct results', () => {
   it('micah_boswell_facts', async () => {
     const f = (await call(client, 'micah_boswell_facts')).json();
     expect(f.name).toBe('Micah Boswell');
-    expect(f.identity.role).toBe('Product Designer');
+    expect(f.identity.role).toBe('Principal UX Designer/Architect'); // Micah 2026-11-30: new title, everywhere
     expect(f.identity.employer).toBeUndefined(); // Micah 2026-11-25: no employer outside resumes
     expect(f.mentoring.designersMentored).toBe(47);
   });
@@ -60,7 +60,7 @@ describe('tools return non-empty, correct results', () => {
   it('micah_boswell_work', async () => {
     const w = (await call(client, 'micah_boswell_work')).json();
     expect(w.roles.length).toBe(13);
-    expect(w.roles[0]).toMatchObject({ title: 'Product Designer', org: '', start: 2021 });
+    expect(w.roles[0]).toMatchObject({ title: 'Principal UX Designer/Architect', org: '', start: 2021 });
     expect(w.roles[12].start).toBe(1998);
   });
   it('micah_boswell_writing', async () => {
