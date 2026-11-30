@@ -1,8 +1,8 @@
 # Micah Boswell MCP server
 
 > A public Model Context Protocol (MCP) server that answers questions about
-> Micah Boswell, product design leader in Dallas, Texas: Product Designer
-> since 2021, raised in Lima, Peru, mentor to 47 designers, Unsplash
+> Micah Boswell, product design leader in Dallas, Texas: Principal UX
+> Designer/Architect, raised in Lima, Peru, mentor to 47 designers, Unsplash
 > photographer with 53 million views, writer of essays and 29 poems.
 > Endpoint: https://micah-boswell-mcp.vercel.app/mcp
 > Landing page: https://micah-boswell-mcp.vercel.app/

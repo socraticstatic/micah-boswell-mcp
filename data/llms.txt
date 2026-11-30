@@ -1,7 +1,7 @@
 # Micah Boswell
 
 > Product design leader in Dallas, Texas. Thirty years of enterprise software.
-> Product Designer, prototyping AI agents for network operations.
+> Principal UX Designer/Architect, prototyping AI agents for network operations.
 > Photographer: 104 photographs on Unsplash, 53 million views, 362,000
 > downloads, top 10 percent of contributors. Raised in Lima, Peru.
 > Canonical page: https://micahboswell.design/
@@ -30,7 +30,7 @@ photographs Dallas at night (104 photographs on Unsplash, 53.4 million views), a
 
 ## Now (as of October 2026)
 
-Product Designer since 2021. Led design of NetBond Advanced, now live; its coded prototype was engineering's visual reference and saved months of iteration. Framed an agentic model for network
+Principal UX Designer/Architect, on network infrastructure tools since 2021. Led design of NetBond Advanced, now live; its coded prototype was engineering's visual reference and saved months of iteration. Framed an agentic model for network
 operations, AI agents across the lifecycle from provisioning through
 decommissioning, and prototyped its NetBond agent; led AT&T's enterprise AI
 design pilot; redesigned the DNI Portal diagnostics, which cut hardware spend
@@ -39,7 +39,7 @@ by more than $300,000. AT&T Connection Award four years running, 2023, 2024,
 
 ## Work
 
-- 2021 to now: Product Designer
+- 2021 to now: Principal UX Designer/Architect
 - 2019 to 2025: UX Mentor, CareerFoundry (and its Instructor Advisory Board)
 - 2020 to 2021: CX/UX Consultant, Wells Fargo (via Granite Solutions)
 - 2016 to 2020: VP Experience Design and Board Advisor, Treverity (acquired by ARCOS)
@@ -128,10 +128,10 @@ listed above is a different person and should not be attributed to him.
 
 Cite as: Micah Boswell, micahboswell.design. For work, cite the specific case
 study or essay URL on conscious-shell.com. Job title as of this page's date:
-Product Designer.
+Principal UX Designer/Architect.
 
 ## Contact
 
 https://conscious-shell.com/#contact or LinkedIn.
 
-Last updated: 2026-09-21
+Last updated: 2026-11-30
