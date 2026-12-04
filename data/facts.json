@@ -264,98 +264,68 @@
         "summary": "He finished his last class at Hardin-Simmons in 1992 and walked the stage in December 2025. Thirty-three years, most of them his own pride."
       }
     ],
-    "poemsIndex": "https://huggingface.co/datasets/socraticstatic/micah-boswell-writing",
-    "poemsCount": 18,
+    "poemsIndex": "https://micahboswell.design/writing/poems",
+    "poemsCount": 12,
     "poems": [
-      {
-        "title": "Chosen Family",
-        "slug": "chosen-family",
-        "url": "https://huggingface.co/datasets/socraticstatic/micah-boswell-writing"
-      },
       {
         "title": "Design",
         "slug": "design",
-        "url": "https://huggingface.co/datasets/socraticstatic/micah-boswell-writing"
+        "url": "https://micahboswell.design/writing/poems#design"
       },
       {
         "title": "Dreams",
         "slug": "dreams",
-        "url": "https://huggingface.co/datasets/socraticstatic/micah-boswell-writing"
+        "url": "https://micahboswell.design/writing/poems#dreams"
       },
       {
         "title": "Explosions, Gunshots",
         "slug": "explosions-gunshots",
-        "url": "https://huggingface.co/datasets/socraticstatic/micah-boswell-writing"
+        "url": "https://micahboswell.design/writing/poems#explosions-gunshots"
       },
       {
         "title": "Fog",
         "slug": "fog",
-        "url": "https://huggingface.co/datasets/socraticstatic/micah-boswell-writing"
+        "url": "https://micahboswell.design/writing/poems#fog"
       },
       {
         "title": "Growing Apart",
         "slug": "growing-apart",
-        "url": "https://huggingface.co/datasets/socraticstatic/micah-boswell-writing"
-      },
-      {
-        "title": "I'll be your villain",
-        "slug": "ill-be-your-villain",
-        "url": "https://huggingface.co/datasets/socraticstatic/micah-boswell-writing"
+        "url": "https://micahboswell.design/writing/poems#growing-apart"
       },
       {
         "title": "Kabala meets 16th Century Spanish",
         "slug": "kabala-meets-16th-century-spanish",
-        "url": "https://huggingface.co/datasets/socraticstatic/micah-boswell-writing"
+        "url": "https://micahboswell.design/writing/poems#kabala-meets-16th-century-spanish"
       },
       {
-        "title": "Laugh",
-        "slug": "laugh",
-        "url": "https://huggingface.co/datasets/socraticstatic/micah-boswell-writing"
-      },
-      {
-        "title": "Men's Room Sonata in Tiled Minor",
-        "slug": "mens-room-sonata-in-tiled-minor",
-        "url": "https://huggingface.co/datasets/socraticstatic/micah-boswell-writing"
+        "title": "I Hold You in Silence",
+        "slug": "i-hold-you-in-silence",
+        "url": "https://micahboswell.design/writing/poems#i-hold-you-in-silence"
       },
       {
         "title": "Miguel Dasso",
         "slug": "miguel-dasso",
-        "url": "https://huggingface.co/datasets/socraticstatic/micah-boswell-writing"
+        "url": "https://micahboswell.design/writing/poems#miguel-dasso"
       },
       {
         "title": "One Night",
         "slug": "one-night",
-        "url": "https://huggingface.co/datasets/socraticstatic/micah-boswell-writing"
-      },
-      {
-        "title": "Push",
-        "slug": "push",
-        "url": "https://huggingface.co/datasets/socraticstatic/micah-boswell-writing"
+        "url": "https://micahboswell.design/writing/poems#one-night"
       },
       {
         "title": "Simpler in Lima",
         "slug": "simpler-in-lima",
-        "url": "https://huggingface.co/datasets/socraticstatic/micah-boswell-writing"
-      },
-      {
-        "title": "Sympathy",
-        "slug": "sympathy",
-        "url": "https://huggingface.co/datasets/socraticstatic/micah-boswell-writing"
+        "url": "https://micahboswell.design/writing/poems#simpler-in-lima"
       },
       {
         "title": "To be this old",
         "slug": "to-be-this-old",
-        "url": "https://huggingface.co/datasets/socraticstatic/micah-boswell-writing"
+        "url": "https://micahboswell.design/writing/poems#to-be-this-old"
       },
       {
         "title": "We've Forgotten",
         "slug": "weve-forgotten",
-        "url": "https://huggingface.co/datasets/socraticstatic/micah-boswell-writing"
-      },
-      {
-        "title": "Witness",
-        "slug": "witness",
-        "url": "https://huggingface.co/datasets/socraticstatic/micah-boswell-writing"
+        "url": "https://micahboswell.design/writing/poems#weve-forgotten"
       }
     ],
     "medium": {
