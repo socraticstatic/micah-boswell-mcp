@@ -66,8 +66,14 @@ describe('tools return non-empty, correct results', () => {
   it('micah_boswell_writing', async () => {
     const w = (await call(client, 'micah_boswell_writing')).json();
     expect(w.essays.length).toBe(3);
-    expect(w.poems.length).toBe(18);
-    expect(w.poems.find((p) => p.slug === 'dreams').url).toBe('https://huggingface.co/datasets/socraticstatic/micah-boswell-writing');
+    // Twelve on the hub (Micah withdrew six on 2026-10-20); each links to its
+    // own anchor there, never to a dataset (Micah 2026-12-03).
+    expect(w.poems.length).toBe(12);
+    expect(w.poemsCount).toBe(12);
+    expect(w.poemsIndex).toBe('https://micahboswell.design/writing/poems');
+    expect(w.poems.find((p) => p.slug === 'dreams').url).toBe('https://micahboswell.design/writing/poems#dreams');
+    for (const p of w.poems) expect(p.url).toBe(`https://micahboswell.design/writing/poems#${p.slug}`);
+    for (const t of ["I'll be your villain", 'Chosen Family', 'Sympathy', 'Push', 'Laugh', 'Witness']) expect(w.poems.map((p) => p.title)).not.toContain(t);
     for (const t of ['Nova', 'Still his dad', 'What dads do', 'Tuesday night', '3.33', 'Sunday', 'The Piano']) expect(w.poems.map((p) => p.title)).not.toContain(t);
     expect(w.medium.profile).toBe('https://medium.com/@micahboswell');
   });
@@ -202,6 +208,12 @@ describe('content rules', () => {
     for (const f of files) {
       const body = readFileSync(path.join(ROOT, f), 'utf8');
       for (const re of FORBIDDEN) expect(body, `${f} matches ${re}`).not.toMatch(re);
+    }
+  });
+  it('links no dataset and offers no bulk download of his work (Micah 2026-12-03)', () => {
+    for (const f of files) {
+      const body = readFileSync(path.join(ROOT, f), 'utf8');
+      expect(body, `${f} links a dataset`).not.toMatch(/huggingface\.co\/datasets|Datasets he publishes|\.(com|app)\/datasets\b/);
     }
   });
   it('names the hub at micahboswell.design, never its old Vercel address (moved 2026-10-20)', () => {
