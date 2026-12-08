@@ -50,7 +50,8 @@ a { color: var(--ink-strong); text-decoration: none; border-bottom: 1px solid va
 a:hover, a:focus-visible { color: var(--accent); border-bottom-color: var(--accent); outline: none; }
 .wrap { max-width: 72ch; margin: 0 auto; }
 nav.site { display: flex; flex-wrap: wrap; gap: 1.25rem; padding: 1.5rem 0 0; font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase; }
-nav.site a { border-bottom: 0; color: var(--ink-soft); }
+nav.site a { border-bottom: 0; color: var(--ink-soft); white-space: nowrap; }
+@media (max-width: 430px) { nav.site { gap: 0.5rem 0.85rem; font-size: 0.7rem; letter-spacing: 0.04em; } }
 nav.site a[aria-current="page"], nav.site a:hover { color: var(--accent); }
 header { padding: 3rem 0 2rem; }
 .eyebrow { color: var(--accent); font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; margin: 0 0 1rem; }
