@@ -31,6 +31,46 @@ describe('landing page finish', () => {
   });
 });
 
+// Site gate look, 2026-12-10 (second pass): what the first pass left.
+describe('landing page on a phone', () => {
+  it('the endpoint never breaks mid-word: it shrinks to fit, then breaks before the path', () => {
+    expect(rule('.endpoint')).not.toMatch(/word-break: break-all/);
+    expect(rule('.endpoint')).toMatch(/font-size: clamp\(/);
+    expect(html).toContain('<p class="endpoint"><code><span class="nb">https://micah-boswell-mcp.vercel.app</span><wbr><span class="nb">/mcp</span></code></p>');
+  });
+  it('a code block that scrolls sideways can be reached and scrolled from the keyboard', () => {
+    const blocks = html.match(/<pre[^>]*>/g);
+    expect(blocks).toHaveLength(3);
+    for (const b of blocks.filter((x) => !x.includes('class="line"'))) {
+      expect(b).toMatch(/tabindex="0"/);
+      expect(b).toMatch(/role="region"/);
+      expect(b).toMatch(/aria-label="[^"]+"/);
+    }
+    expect(rule('pre:focus-visible')).toMatch(/outline: /);
+  });
+  it('the four nav links hold one line at 320', () => {
+    const narrow = css.match(/@media \(max-width: 340px\) \{ nav\.site \{([^}]*)\}/);
+    expect(narrow, 'a rule for the narrowest phones').toBeTruthy();
+    expect(narrow[1]).toMatch(/font-size: 0\.66rem/);
+  });
+  it('a file name or a domain in running text never breaks at its hyphen', () => {
+    expect(html).toContain('<a class="nb" href="https://micahboswell.design/llms-full.txt">llms-full.txt</a>');
+    expect(html).toContain('<a class="nb" href="https://conscious-shell.com/llms.txt">conscious-shell.com/llms.txt</a>');
+    expect(html).toContain('from <span class="nb">conscious-shell.com</span>.');
+  });
+  it('the opening line does not end on one word', () => {
+    expect(rule('.dek')).toMatch(/text-wrap: balance/);
+  });
+});
+
+describe('landing page links', () => {
+  it('does not send anyone to the Smithery listing, which is gone', () => {
+    // 404 in a browser on 2026-12-10; Smithery shut its gateway on 2026-10-31.
+    expect(html).not.toMatch(/smithery/i);
+    expect(readFileSync(path.join(ROOT, 'README.md'), 'utf8')).not.toMatch(/smithery/i);
+  });
+});
+
 describe('landing page facts', () => {
   it('the footer date is the date of the bundled facts', () => {
     const facts = JSON.parse(readFileSync(path.join(ROOT, 'data/facts.json'), 'utf8'));
