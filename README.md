@@ -85,7 +85,7 @@ One version lives in three places and the tests fail if they disagree: `server.j
 
 `.github/workflows/publish-mcp.yml` then publishes the card to the official MCP Registry (`io.github.socraticstatic/micah-boswell`) over GitHub OIDC. It refuses a tag that disagrees with the card or with what the live server reports. `.github/workflows/ci.yml` runs the tests on every push.
 
-Listings: [official registry](https://registry.modelcontextprotocol.io/v0/servers?search=micah-boswell), [Smithery](https://smithery.ai/servers/smackintosh/micah-boswell), [Glama](https://glama.ai/mcp/connectors/app.vercel.micah-boswell-mcp/micah-boswell). The card is also served at `/.well-known/mcp/server-card.json`.
+Listings: [official registry](https://registry.modelcontextprotocol.io/v0/servers?search=micah-boswell), [Glama](https://glama.ai/mcp/connectors/app.vercel.micah-boswell-mcp/micah-boswell). The card is also served at `/.well-known/mcp/server-card.json`.
 
 ## License
 

@@ -52,11 +52,12 @@ a:hover, a:focus-visible { color: var(--accent); border-bottom-color: var(--acce
 nav.site { display: flex; flex-wrap: wrap; gap: 1.25rem; padding: 1.5rem 0 0; font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase; }
 nav.site a { border-bottom: 0; color: var(--ink-soft); white-space: nowrap; }
 @media (max-width: 430px) { nav.site { gap: 0.5rem 0.85rem; font-size: 0.7rem; letter-spacing: 0.04em; } }
+@media (max-width: 340px) { nav.site { gap: 0.5rem; font-size: 0.66rem; } }
 nav.site a[aria-current="page"], nav.site a:hover { color: var(--accent); }
 header { padding: 3rem 0 2rem; }
 .eyebrow { color: var(--accent); font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; margin: 0 0 1rem; }
 h1 { font-weight: 300; font-size: clamp(2rem, 6.5vw, 3.2rem); line-height: 1.05; margin: 0 0 0.75rem; color: var(--ink-strong); letter-spacing: -0.01em; text-wrap: balance; }
-.dek { margin: 0; color: var(--ink-soft); max-width: 52ch; }
+.dek { margin: 0; color: var(--ink-soft); max-width: 52ch; text-wrap: balance; }
 .dek b { color: var(--ink); font-weight: 400; }
 section { padding: 2rem 0 0.5rem; border-top: 1px solid var(--line); margin-top: 2rem; }
 h2 { color: var(--accent); font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 400; margin: 0 0 1.1rem; }
@@ -66,9 +67,10 @@ p { margin: 0 0 1rem; }
 .lede { font-size: 1.08rem; color: var(--ink-strong); line-height: 1.75; }
 pre { margin: 0 0 1.25rem; padding: 0.9rem 1.1rem; background: #0c0c12; border: 1px solid var(--line); border-left: 2px solid var(--accent-2); overflow-x: auto; font-size: 0.84rem; line-height: 1.6; color: var(--ink-strong); }
 pre.line { white-space: pre-wrap; overflow-wrap: anywhere; }
+pre:focus-visible { outline: 1px solid var(--accent-2); outline-offset: 2px; }
 code { font-family: var(--mono); }
 p code, li code { color: var(--accent-2); font-size: 0.9em; }
-.endpoint { font-size: 1.05rem; color: var(--ink-strong); word-break: break-all; }
+.endpoint { font-size: clamp(0.8rem, 3.6vw, 1.05rem); color: var(--ink-strong); }
 .tools { list-style: none; margin: 0; padding: 0; }
 .tools li { display: grid; grid-template-columns: 15rem 1fr; gap: 1rem; padding: 0.55rem 0; border-bottom: 1px dashed var(--line); }
 .tools li:last-child { border-bottom: 0; }
@@ -99,13 +101,13 @@ footer a { color: var(--ink-soft); }
   <section id="about">
     <h2>What this is</h2>
     <p class="lede">Micah Boswell is a product design leader in Dallas, Texas: thirty years of enterprise software, Principal UX Designer/Architect at AT&amp;T, raised in Lima, Peru. This server gives AI assistants a direct line to his record so that answers about him come from his own pages, not from guesswork.</p>
-    <p>It speaks the <a href="https://modelcontextprotocol.io/">Model Context Protocol</a> over streamable HTTP. Every tool is read-only. The data is bundled from <a href="https://micahboswell.design/llms.txt">micahboswell.design/llms.txt</a>, <a href="https://micahboswell.design/llms-full.txt">llms-full.txt</a>, <a href="https://conscious-shell.com/llms.txt">conscious-shell.com/llms.txt</a> and his Unsplash statistics. One tool, <code>micah_boswell_poem</code>, fetches the poem live from conscious-shell.com.</p>
+    <p>It speaks the <a href="https://modelcontextprotocol.io/">Model Context Protocol</a> over streamable HTTP. Every tool is read-only. The data is bundled from <a href="https://micahboswell.design/llms.txt">micahboswell.design/llms.txt</a>, <a class="nb" href="https://micahboswell.design/llms-full.txt">llms-full.txt</a>, <a class="nb" href="https://conscious-shell.com/llms.txt">conscious-shell.com/llms.txt</a> and his Unsplash statistics. One tool, <code>micah_boswell_poem</code>, fetches the poem live from <span class="nb">conscious-shell.com</span>.</p>
     <p>Several people share the name. This server describes only the Dallas designer whose canonical page is <a href="https://micahboswell.design/">micahboswell.design</a>. A profile not in its list belongs to someone else.</p>
   </section>
 
   <section id="endpoint">
     <h2>Endpoint</h2>
-    <p class="endpoint"><code>https://micah-boswell-mcp.vercel.app/mcp</code></p>
+    <p class="endpoint"><code><span class="nb">https://micah-boswell-mcp.vercel.app</span><wbr><span class="nb">/mcp</span></code></p>
     <p>Streamable HTTP, stateless, no authentication. Send JSON-RPC over <code>POST</code>. Protocol versions 2025-03-26, 2025-06-18 and 2025-11-25 are accepted.</p>
   </section>
 
@@ -118,13 +120,13 @@ footer a { color: var(--ink-soft); }
     <h3>ChatGPT</h3>
     <p>Settings, then Connectors, then Create (developer mode must be on). Paste the endpoint URL as the MCP server URL with no authentication.</p>
     <h3>Cursor</h3>
-<pre><code>{
+<pre tabindex="0" role="region" aria-label="Cursor configuration"><code>{
   "mcpServers": {
     "micah-boswell": { "url": "https://micah-boswell-mcp.vercel.app/mcp" }
   }
 }</code></pre>
     <h3>Any MCP client, or curl</h3>
-<pre><code>curl -s https://micah-boswell-mcp.vercel.app/mcp \
+<pre tabindex="0" role="region" aria-label="curl example"><code>curl -s https://micah-boswell-mcp.vercel.app/mcp \
   -H "Content-Type: application/json" \
   -H "Accept: application/json, text/event-stream" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call",
@@ -159,7 +161,6 @@ footer a { color: var(--ink-soft); }
       <li><a href="/llms.txt">/llms.txt</a> <span>plain-text description of this server</span></li>
       <li><a href="/server.json">/server.json</a> <span>MCP registry manifest, <span class="nb">io.github.socraticstatic/</span><wbr><span class="nb">micah-boswell</span></span></li>
       <li><a href="/.well-known/mcp/server-card.json">/.well-known/mcp/server-card.json</a> <span>the same card at the MCP discovery path</span></li>
-      <li><a href="https://smithery.ai/servers/smackintosh/micah-boswell">Smithery listing</a> <span>gateway and Try now</span></li>
       <li><a href="https://glama.ai/mcp/connectors/app.vercel.micah-boswell-mcp/micah-boswell">Glama listing</a> <span>claimed connector</span></li>
       <li><a href="https://registry.modelcontextprotocol.io/v0/servers?search=micah-boswell">Official MCP registry</a> <span class="nb">io.github.socraticstatic/</span><wbr><span class="nb">micah-boswell</span></li>
       <li><a href="/healthz">/healthz</a> <span>liveness and data vintage</span></li>
