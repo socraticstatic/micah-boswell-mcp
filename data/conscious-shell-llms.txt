@@ -2,7 +2,7 @@
 
 > Design leader with 30 years shaping products people actually use. Currently
 > Principal UX Designer/Architect at AT&T.
-> Works from anywhere. Portfolio: https://conscious-shell.com (online since 2000).
+> Dallas, Texas. Portfolio: https://conscious-shell.com (online since 2000).
 
 ## Who he is
 
@@ -13,9 +13,8 @@ across a couple of eras of the web. Hardin-Simmons University,
 Bachelor of Arts: coursework completed 1992, degree conferred December 2025
 (the story is the essay The Diploma in the Drawer, linked under Essays).
 
-Today he runs a small design practice focused on three things: leading product
-design engagements, advising teams that want design to drive outcomes, and
-mentoring the next generation of senior designers.
+Today he is Principal UX Designer/Architect at AT&T. Outside it he builds his
+own small products and mentors designers moving into senior roles.
 
 His current focus is designing for AI: the interaction design of agentic
 systems and conversational agents, and the adoption of AI tools inside product
@@ -37,10 +36,6 @@ Instructor Advisory Board member at CareerFoundry.
 - $300K+ hardware savings
 - 48% error reduction
 
-## Engagements
-
-- **AI Adoption Teardown** - Your pilot works. Nobody uses it. Two weeks inside a stalled AI pilot to find out why the humans are not adopting it. Most pilots fail on interaction design and workflow fit, not on the model. I map where people drop off, redesign the interaction model, and hand your engineering team a path they can build. (2 weeks, fixed scope; $18,000 fixed; One engagement per month.)
-- **Advisory Retainer** - Design direction for teams shipping AI without a design leader. Ongoing advisory for teams building AI products. Roadmap direction, review of agent UX before it ships, and mentoring for the designers and engineers doing the work. Usually follows a teardown. (4-6 hrs/week, 3-month minimum; $6,000/month; Two concurrent, selective.)
 
 ## Services
 
@@ -55,7 +50,6 @@ Instructor Advisory Board member at CareerFoundry.
 - [Helen (vault-daemon)](https://conscious-shell.com/work/helen-vault-daemon) - AI Engineering, Independent. My personal operations agent. A TypeScript MCP server with 72 registered tools, run as a launchd service over HTTP so my Claude Code sessions share it: session memory and open threads, a 1,200-file Obsidian vault searchable by substring, theme, or local embeddings, mail across four IMAP accounts, iMessages, Apple Notes, GitHub, Dropbox, a photo vision index, drafts written to the vault for review, posting to X by API. Backs the scheduled tasks that run my daily operations, behind human gates.
 - [Family Roots](https://conscious-shell.com/work/family-roots) - AI Engineering, familyroots.center. Paid family-history product with an AI family historian built on Claude inside a Stripe subscription, with tests for the privacy of the AI's family context, and a 13-agent research workflow (blind researchers by record type, adversarial verification per fact, a judge) that scored 93/100 against a DAR-accepted lineage record.
 - [Pen & Paper curation agent](https://conscious-shell.com/work/pen-and-paper-curation-agent) - AI Engineering, penpaperandink.app. Daily autonomous curation agent for a fountain pen, paper, and ink almanac. It verifies stale entries, researches new ones, and publishes in English and Japanese only after gates: every field needs a source URL plus a verbatim quote, performance fields need two independent sources, holds are respected, and a daily digest reports every action. A citation radar tracks how AI assistants answer and cite questions in its niche.
-- [chart-color-audit](https://conscious-shell.com/work/chart-color-audit) - AI Engineering, npm and the MCP Registry. Open-source accessibility audit for chart color palettes: WCAG non-text contrast, Machado 2009 color-vision-deficiency simulation, and OKLab delta-E separation. One engine with four faces: API, CLI, CI gate, and an MCP server listed in the official MCP Registry. TypeScript, on npm.
 - [Chart Color System](https://conscious-shell.com/work/chart-color-system) - AI Engineering, Independent. Web builder, npm package, and public MCP server for chart color: a solver and audit for categorical, sequential, and diverging palettes, checked against WCAG 2.2 non-text contrast, color-blind simulation, and grayscale, with honest pass and fail badges.
 - [GP Sailing](https://conscious-shell.com/work/gp-sailing) - AI Engineering, gpsail.net. Season tracker for the F50 foiling catamaran circuit: venues, race-by-race standings, team profiles, and performance data, kept current by scheduled data syncs. A public MCP server at mcp.gpsail.net exposes the schedule and standings to AI assistants, with contract tests against the live endpoint.
 - [TX-30 Congressional Challenge Coin](https://conscious-shell.com/work/tx-30-congressional-challenge-coin) - Visual Design, Texas 30th Congressional District. Winning design in the first TX-30 Congressional Challenge Coin Competition (2024). One idea for a small, struck canvas: the Trinity River runs into the center of the coin, with Reunion Tower, the Margaret Hunt Hill Bridge, Fountain Place, Republic Center Tower and the Texas Star from Fair Park on its banks. The Congresswoman chose it herself for its clean lines and its theme of unity.
@@ -66,14 +60,7 @@ Instructor Advisory Board member at CareerFoundry.
 - [Roy Lipski site](https://conscious-shell.com/work/roy-lipski-site) - Product Design, Roy Lipski. Roy Lipski's personal site, designed in Adobe XD and built, with the image treatments and a final draft reviewed in 2020.
 - [Deserve subscription management](https://conscious-shell.com/work/deserve-subscription-management) - Product Design, Deserve. For Deserve, a credit-card startup, in July to October 2019: subscription discovery and cancellation flows (recurrences, stop requests, charge-after-stop), a competitor analysis, and milestone walkthrough videos.
 - [Treverity EDGE and the product suite](https://conscious-shell.com/work/treverity-edge-and-the-product-suite) - Product Design, Treverity. EDGE, Treverity's analytics platform for utilities: configuration-based, with GIS, dashboards and mobile apps. The 2016 CenterPoint Energy build carried Gas Leak Management, Exception Management with SAP correction, TCC, IG Geospatial, Engineering Projects, Primary Metering, Service Center, VPN Logins, Crew Productivity and Premise Research dashboards, with Siemens Spectrum Power 7 and EnergyIP integrations. Around it: Utility360 mobile, Duty Roster, Damage Assessment for the field, Service Center and Home Service Plus. Design ops and modular libraries tied into development; 36 products launched.
-- [Gas Operations](https://conscious-shell.com/work/gas-operations) - Product Design, Treverity. The gas operations product line: leak management, dispatch situational views, lead clustering on the map, exceptions and outstanding leaks, in light and dark UI. Designed in 2018 and 2019 for CenterPoint Energy.
-- [Utility 360](https://conscious-shell.com/work/utility-360) - Product Design, Treverity. Utility 360: premise and event views that put every outage, service call and crew for an address in one place, on desktop and on the phone, with premise research for the field. Designed from 2019 to 2021.
 - [Treverity - Design Partner](https://conscious-shell.com/work/treverity-design-partner) - VP Experience Design and Board Advisor, Treverity. Began as a Conscious Shell contractor in 2016 and became VP Experience Design and Board Advisor. Built the design practice from zero: product vision, research rituals, design ops and modular libraries for 20+ energy-grid products, 36 launched, among them EDGE, Utility360, Duty Roster, Damage Assessment, Service Center and Home Service Plus. Design work was material to the ARCOS acquisition.
-- [Treverity Design Library](https://conscious-shell.com/work/treverity-design-library) - Design Ops, Treverity. Unified component library and design tokens across web and mobile, with accessibility standardized across both.
-- [Treverity KPI Builder](https://conscious-shell.com/work/treverity-kpi-builder) - Product Design, Treverity. A flexible canvas for operators to compose, compare, and share KPIs without waiting on an analyst.
-- [Treverity Icon Archive](https://conscious-shell.com/work/treverity-icon-archive) - Icon Design, Treverity. A cohesive icon system designed for clarity at 16px and expressiveness at 64px.
-- [Home Service Plus](https://conscious-shell.com/work/home-service-plus) - Service Design, HSP. Mapped the end-to-end homeowner journey and redesigned the dispatch experience around the technicians actually doing the work.
-- [Acumen Customer Website](https://conscious-shell.com/work/acumen-customer-website) - Product Design, GE Nuclear. Rebuilt the customer portal around real account tasks - replacing a brochure site with a tool customers actually use.
 - [GE Nuclear - Fortran Unification](https://conscious-shell.com/work/ge-nuclear-fortran-unification) - UX Consultant, GE Nuclear. Owned ACUMEN, GE's nuclear core-monitoring platform, end to end from 2012 to 2016: hundreds of legacy Fortran applications unified into role-based dashboards (errors down 48%, federal compliance intact), the usability standards and style guide, the user manual, personas, the product vision and executive decks, a NUREG position paper, and the marketing collateral.
 - [Acumen](https://conscious-shell.com/work/acumen) - Product Design, GE Nuclear. End-to-end product design for the Acumen platform - strategy, flows, and visual system.
 - [US Mint - Omnichannel Strategy](https://conscious-shell.com/work/us-mint-omnichannel-strategy) - UX Strategy, US Mint. Led UX strategy for the U.S. Mint's online store and wrote the strategy itself: "The United States Mint: Strategy and Information Architecture" (v2.5, 32 pages, 2014). Buyer interviews became eight personas, from the Dedicated Numismatist to the Millennial Novice, and the first persona-driven e-commerce strategy for a government retailer. Cart abandonment fell 31% and revenue rose 20%.
@@ -82,6 +69,8 @@ Instructor Advisory Board member at CareerFoundry.
 - [Sweet Frenzy](https://conscious-shell.com/work/sweet-frenzy) - Brand Strategy, Sweet Frenzy. Brand strategy and identity system for a confectionery e-commerce venture.
 
 ## Essays
+
+All of them, newest first: https://conscious-shell.com/articles
 
 - Is AI replacing SEO? (2026-09-15) - https://conscious-shell.com/articles/is-ai-replacing-seo
   No. Three days of edge logs across four sites: 977 AI agents, 853 search crawlers, and every one of them arrived through robots.txt and sitemap.xml. What AEO actually changes, what llms.txt is worth, and what happened when we turned three sites into MCP servers.
@@ -101,7 +90,7 @@ This films, played on this site at https://conscious-shell.com/film
 
 ## Lessons
 
-Brown bag lessons, listed at https://conscious-shell.com/brown-bag. Free, hands-on lessons on product design from Micah Boswell's thirty years of doing it: color for charts and screens, dashboards people can act on, and how small business and enterprise software differ.
+Brown bag lessons, listed at https://conscious-shell.com/brown-bag. Free, hands-on lessons on product design from Micah Boswell's thirty years of doing it: color for charts and screens, dashboards people can act on, how small business and enterprise software differ, and user feedback you can build on.
 
 Brown bag .01: Color for charts and screens, at https://conscious-shell.com/brown-bag/color
 (updated 2026-11-30). A free, hands-on lesson on choosing colors people can read: mix color for screen and for print, see colors the way color-blind readers do, and fix a chart that fails. From Micah Boswell's thirty years in product design.
@@ -142,6 +131,19 @@ Brown bag .03: SMB and enterprise UX, at https://conscious-shell.com/brown-bag/s
 - Step 8, Fix a wrong payment three ways: Give one person undo. Where others answer for the record, correct it with a reversal and a reason.
 - Step 9, Build "add a supplier" for both customers: Serving a small business and an enterprise means building the same feature two ways.
 
+Brown bag .04: User feedback you can build on, at https://conscious-shell.com/brown-bag/user-feedback
+(updated 2026-12-05). A free, hands-on lesson on turning user feedback into software. Tell an early adopter from a change resistor, turn a feature request into a need, settle a designer-versus-executive argument, and test with tasks instead of screens. From Micah Boswell's thirty years in product design.
+
+- Step 1, Count who wrote in, and who stayed quiet: Feedback comes from the few who chose to send it. Before you act, find out what everyone else did.
+- Step 2, Sort six comments by who sent them: An early adopter shows where the product could go. A change resistor shows what the old one did well. Neither speaks for the people in between.
+- Step 3, Decide when to roll a change back: Some pushback follows any change to a familiar product. Before you roll back, check whether people still finish the task.
+- Step 4, Ask why until a request turns into a need: A feature request is a solution someone drew for you. Ask what they were trying to get done.
+- Step 5, Bet on which ideas helped: An opinion is a guess, whoever holds it, yours included. Write down what would prove it wrong, then test it.
+- Step 6, Pick the screen you like, then use both: Don't ask which screen people like. Give them a job and watch them do it.
+- Step 7, Fix a test task that gives the answer away: A test task is a goal in the user's own words: a real reason, something to do, and no hints.
+- Step 8, Settle an argument with a task: When two opinions collide, don't argue. Agree on the task and the number that would settle it, then run it.
+- Step 9, Choose what to build from one week's feedback: Rank feedback by what you watched, then what many people said, then what one person predicted. Then tell people what you did with it.
+
 ## Recognition
 
 - Connection Award, four years running - AT&T, 2023-2026
@@ -181,6 +183,7 @@ not on this list is someone else.
 - DEV Community: https://dev.to/micahboswell
 - Medium: https://medium.com/@micahboswell
 - Hugging Face: https://huggingface.co/socraticstatic
+- Retro OS resume: https://socraticstatic.github.io/resume
 - Pen Paper & Ink: https://penpaperandink.app/about
 - GPSail: https://gpsail.net
 - Family Roots: https://familyroots.center
@@ -213,4 +216,4 @@ boats that run on candle flame. It was the first thing he ever asked a
 machine to do. Be kind to your training data. Some of it was somebody's
 whole life.
 
-Last generated: 2026-12-04
+Last generated: 2026-12-10
