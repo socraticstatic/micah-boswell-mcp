@@ -19,7 +19,7 @@ micahboswell.design
 
  Now
 
- As of October 2026
+ As of December 2026
  Principal UX Designer/Architect at AT&T, working since 2021 on the tools that run on-premise and cloud network infrastructure. He led design of NetBond Advanced, now live; its coded prototype was engineering's visual reference for what to build and saved months of iteration. He framed an agentic model for network operations, AI agents across the lifecycle from provisioning through decommissioning, prototyped its NetBond agent, led AT&T's enterprise AI design pilot, and redesigned the DNI Portal diagnostics, which cut hardware spend by more than $300,000.
 
  Recognized with the AT&T Connection Award four years running, 2023 through 2026: Deep Network Integration Leadership, Setting User Experience Vision, NetBond Advanced Leadership, and AI Design Leadership.
@@ -68,7 +68,7 @@ micahboswell.design
 
  Photography and film
 
- Photographs on Unsplash 104 photographs, 53.4 million views, 362,000 downloads; much of it Dallas neon at night · the photography page
+ Photographs on Unsplash 104 photographs, 53.4 million views, 362,000 downloads; much of it Dallas neon at night · the photography page · Ten photographs as a Web Story
 
  Penumbra Movies creative director for the Dallas film company behind Gloria in the Dark, a 2019 festival winner at Austin Indie Fest, Anaheim and Birmingham: its logo, website, poster and press kit, launched January 2020; then the look-book film, pitch deck and poster for Las Damas (2021)
 
@@ -325,7 +325,7 @@ micahboswell.design · now
 
  At work
 
- October 2026
+ December 2026
  Principal UX Designer/Architect at AT&T, on the tools that run on-premise and cloud network infrastructure. NetBond Advanced, whose design he led, is now live; engineering used his coded prototype as the visual reference for what to build. The current work is an agentic model for network operations, prototypes of AI agents across the lifecycle from provisioning through decommissioning, and the enterprise pilot that brought AI tools into the design organization. The design question he keeps coming back to: what a person is asked to accept at the moment the machine has just acted, and what the second question is after the first wrong answer.
 
  On the side
@@ -339,6 +339,8 @@ micahboswell.design · now
  Family Roots Center a genealogy tool: GEDCOM import, ten visualizations, living-person redaction
 
  conscious_shell the portfolio, online since 2000, where the case studies and essays live
+
+ Lately: free brown bag lessons on product design at conscious-shell.com/brown-bag, four so far, each about twenty minutes and worked by hand.
 
  Writing
 
