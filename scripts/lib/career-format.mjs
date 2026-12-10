@@ -58,3 +58,9 @@ export function applyCareer(facts, career, today) {
   if (JSON.stringify([out.work.roles, out.awards, out.certifications.list, out.education]) !== before) out.lastUpdated = today;
   return out;
 }
+
+// The landing page prints the date of the bundled facts in its footer. Keep it
+// in step with data/facts.json so the page never claims an older refresh.
+export function stampPage(html, date) {
+  return html.replace(/(Facts last refreshed <time class="nb" datetime=")[^"]*(">)[^<]*(<\/time>)/, `$1${date}$2${date}$3`);
+}
