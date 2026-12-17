@@ -184,6 +184,18 @@ describe('HTTP transport (api/mcp.js through the dev server)', () => {
     expect(r.status).toBe(405);
     expect((await r.json()).error.message).toContain('POST');
   });
+  it('CORS on /mcp stays public and limited to POST and OPTIONS', async () => {
+    const opt = await fetch(`${base}/mcp`, { method: 'OPTIONS', headers: { Origin: 'https://example.com', 'Access-Control-Request-Method': 'POST' } });
+    expect(opt.status).toBe(204);
+    expect(opt.headers.get('access-control-allow-origin')).toBe('*');
+    expect(opt.headers.get('access-control-allow-methods')).toBe('POST, OPTIONS');
+    expect(opt.headers.get('access-control-allow-headers')).toBe('content-type, accept, authorization, mcp-protocol-version, mcp-session-id');
+    expect(opt.headers.get('access-control-expose-headers')).toBe('mcp-protocol-version, mcp-session-id');
+    const post = await rpc({ jsonrpc: '2.0', id: 0, method: 'initialize', params: { protocolVersion: '2025-11-25', capabilities: {}, clientInfo: { name: 'test', version: '0' } } });
+    expect(post.status).toBe(200);
+    expect(post.headers.get('access-control-allow-origin')).toBe('*');
+    expect(post.headers.get('access-control-allow-methods')).toBe('POST, OPTIONS');
+  });
   it('serves /, /llms.txt, /server.json, /healthz', async () => {
     const home = await (await fetch(`${base}/`)).text();
     expect(home).toContain('<title>Micah Boswell MCP server</title>');
