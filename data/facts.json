@@ -390,6 +390,11 @@
   },
   "sideProjects": [
     {
+      "name": "LoRA Helper",
+      "url": "https://x.ai/bot/aTrc8Y0g5WlTgAKE6cHW1",
+      "description": "Public still-image LoRA coaching assistant that audits datasets, writes and fixes captions, builds hardware-matched training configs, and organizes fair checkpoint tests."
+    },
+    {
       "name": "Pen Paper & Ink",
       "url": "https://penpaperandink.app/about",
       "description": "A fountain-pen almanac: every specimen measured by hand, dry times, pairings, and an MCP server so assistants can read the data directly."

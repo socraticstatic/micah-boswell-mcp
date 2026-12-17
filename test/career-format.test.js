@@ -68,6 +68,13 @@ describe.skipIf(!hasCanon)('career keys from the canon', () => {
     expect(all).not.toMatch(/190,000|230,000|\$\d/);
     expect(all.includes(EM_DASH)).toBe(false);
   });
+
+  it('certifications.list carries name, issuer and years only; canon-side fields such as audience never reach facts.json', () => {
+    const withAudience = structuredClone(career);
+    withAudience.certifications = withAudience.certifications.map((c) => ({ ...c, audience: { reach: ['public'], stance: 'amplify', origin: 'his' } }));
+    const c = mcpCareer(withAudience);
+    for (const item of c.certificationsList) expect(Object.keys(item).sort()).toEqual(['issuer', 'name', 'years']);
+  });
 });
 
 it('missing canon exits 2 and writes nothing', () => {
@@ -77,11 +84,4 @@ it('missing canon exits 2 and writes nothing', () => {
   expect(r.status).toBe(2);
   expect(r.stderr).toMatch(/career\.json not found: \/nonexistent\/career\.json/);
   expect(statSync(file).mtimeMs).toBe(before);
-});
-
-it('certifications.list carries name, issuer and years only; canon-side fields such as audience never reach facts.json', () => {
-  const career = JSON.parse(readFileSync(canonPath, 'utf8'));
-  career.certifications = career.certifications.map((c) => ({ ...c, audience: { reach: ['public'], stance: 'amplify', origin: 'his' } }));
-  const c = mcpCareer(career);
-  for (const item of c.certificationsList) expect(Object.keys(item).sort()).toEqual(['issuer', 'name', 'years']);
 });
