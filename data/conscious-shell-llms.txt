@@ -72,6 +72,8 @@ Instructor Advisory Board member at CareerFoundry.
 
 All of them, newest first: https://conscious-shell.com/articles
 
+- LoRAs in Plain Terms: What They Are, What I've Learned Training One, and the Gotchas (2026-12-17) - https://conscious-shell.com/articles/loras-in-plain-terms
+  Teaching an AI image maker my look, on a gaming PC. What a LoRA is, what went wrong training one, and what I'd pass on.
 - Is AI replacing SEO? (2026-09-15) - https://conscious-shell.com/articles/is-ai-replacing-seo
   No. Three days of edge logs across four sites: 977 AI agents, 853 search crawlers, and every one of them arrived through robots.txt and sitemap.xml. What AEO actually changes, what llms.txt is worth, and what happened when we turned three sites into MCP servers.
 - What does a UX designer actually do on an AI product? (2026-09-12) - https://conscious-shell.com/articles/what-a-ux-designer-does-on-an-ai-product
@@ -90,27 +92,27 @@ This films, played on this site at https://conscious-shell.com/film
 
 ## Lessons
 
-Brown bag lessons, listed at https://conscious-shell.com/brown-bag. Free, hands-on lessons on product design from Micah Boswell's thirty years of doing it: color for charts and screens, dashboards people can act on, how small business and enterprise software differ, and user feedback you can build on.
+Brown bag lessons, listed at https://conscious-shell.com/brown-bag. Free, hands-on lessons on product design from Micah Boswell's thirty years of doing it: color for charts and screens, dashboards people can act on, how small business and enterprise software differ, user feedback you can build on, and enterprise roles that are complex without being complicated.
 
 Brown bag .01: Color for charts and screens, at https://conscious-shell.com/brown-bag/color
-(updated 2026-11-30). A free, hands-on lesson on choosing colors people can read: mix color for screen and for print, see colors the way color-blind readers do, and fix a chart that fails. From Micah Boswell's thirty years in product design.
+(updated 2026-12-16). A free, hands-on lesson on choosing screen colors people can read: see how screen color differs from print, see colors the way color-blind readers do, and fix a chart that fails. From Micah Boswell's thirty years in product design.
 
-- Step 1, Mix color for screen, then for print: Pick screen colors on a screen and print colors on paper.
-- Step 2, Make a color lighter, darker or softer: Add white for a tint, black for a shade, grey for a tone.
+- Step 1, Mix color for screen, then for print: Know which kind of color you're picking. This lesson picks for screens.
+- Step 2, Make a color lighter, darker or softer: Add white for a tint, black for a shade, gray for a tone.
 - Step 3, Pick colors that go together, then test them: Colors that look good together still have to be told apart. Test them.
 - Step 4, See what color-blind readers see: Never let red against green carry the meaning alone.
 - Step 5, Find one bar among twelve colors: Color points. Use it on the one thing that matters.
-- Step 6, Match the palette to the data: Names get separate hues. Amounts get one hue, light to dark. Change from zero gets two hues that meet in the middle.
-- Step 7, Add lines until the colors fail: Past about five lines, give each one a dash, a marker or a label as well as a color.
+- Step 6, Match the palette to the data: Names get separate hues. Amounts get one hue, light to dark. Change from a real middle, like zero or a target, gets two hues that meet there.
+- Step 7, Add lines until the colors fail: Past four or five lines, give each one a dash, a marker or a label as well as a color.
 - Step 8, Test your own palette: Test your palette where it ships, every time it changes.
 - Step 9, Fix a chart that fails: Measure, change one thing, measure again.
 
 Brown bag .02: Dashboards people can act on, at https://conscious-shell.com/brown-bag/dashboards
-(updated 2026-11-30). A free, hands-on lesson on designing dashboards people can act on. Give a bare number its context, cut a crowded board down to the question it answers, and build a board for one job. From Micah Boswell's thirty years in product design.
+(updated 2026-12-16). A free, hands-on lesson on designing dashboards people can act on. Give a bare number its context, cut a crowded board down to the question it answers, and build a board for one job. From Micah Boswell's thirty years in product design.
 
 - Step 1, Decide if 343 is good or bad: Give every number something to compare it to: a target, a past or a trend.
 - Step 2, Find one answer on a crowded board: Start from the question someone brings, not from the data you have.
-- Step 3, Pick the right chart, or none: Over time, a line. Between things, sorted bars. One value against a target, just the two numbers.
+- Step 3, Pick the right chart, or none: Over time, a line. Between things, sorted bars. One value against a target, no dial: the two numbers are enough.
 - Step 4, Turn twelve depots into one number: Before you roll numbers up, decide what the result must never hide.
 - Step 5, Sort facts into glance, widget and detail: At a glance: I see an issue. In the widget: which one, and how bad. In the detail: I'm diving into the issue.
 - Step 6, Read a board from across the room: A wall board and a laptop board are different products. Decide which one you're building first.
@@ -119,30 +121,43 @@ Brown bag .02: Dashboards people can act on, at https://conscious-shell.com/brow
 - Step 9, Build a board for one dispatcher: One board per job, and never let color carry a status alone.
 
 Brown bag .03: SMB and enterprise UX, at https://conscious-shell.com/brown-bag/smb-and-enterprise
-(updated 2026-11-30). A free, hands-on lesson on how UX and UI change between small business (SMB) software and enterprise software. Match five stakeholders, find one invoice among twelve thousand, split six jobs, and build one feature twice. From Micah Boswell's thirty years in product design.
+(updated 2026-12-16). A free, hands-on lesson on how UX and UI change between small and midsize business (SMB) software and enterprise software. Match five stakeholders, find one invoice among twelve thousand, split six jobs, and build one feature twice. From Micah Boswell's thirty years in product design.
 
 - Step 1, Match each request to the person who asked: In an enterprise the buyer is rarely the user. Name who buys it, who sets it up and who uses it.
 - Step 2, Pick the first screen for three new users: Design the first screen for who arrives: a first result for an owner, the work for a clerk, setup for an admin.
 - Step 3, Find one invoice in 12, then in 12,000: At twelve rows a list is enough. At twelve thousand, search, filter and sort are the way in.
 - Step 4, Split six jobs so nobody controls a payment: Split the jobs so no one person controls a payment, and draw each screen for one role.
 - Step 5, Decide what to do about a pending invoice: "Pending" is not a status. Say who has it, since when, and what happens next.
-- Step 6, Decide which choices the customer gets: Ask only what has no default. Give the rest a good default, and put the setting where an admin finds it.
+- Step 6, Decide which choices the customer gets: Ask only what has no default. Give the rest a good default. Add a setting an admin can find only where customers really differ.
 - Step 7, Enter one invoice on two forms, timed: Guide what people do rarely. Speed up what they do all day.
 - Step 8, Fix a wrong payment three ways: Give one person undo. Where others answer for the record, correct it with a reversal and a reason.
-- Step 9, Build "add a supplier" for both customers: Serving a small business and an enterprise means building the same feature two ways.
+- Step 9, Build "add a supplier" for both customers: Serving a small business and an enterprise means building the same feature two ways. A setting picks which, and the default is the small one.
 
 Brown bag .04: User feedback you can build on, at https://conscious-shell.com/brown-bag/user-feedback
-(updated 2026-12-05). A free, hands-on lesson on turning user feedback into software. Tell an early adopter from a change resistor, turn a feature request into a need, settle a designer-versus-executive argument, and test with tasks instead of screens. From Micah Boswell's thirty years in product design.
+(updated 2026-12-16). A free, hands-on lesson on turning user feedback into software. Tell an early adopter from a change resistor, turn a feature request into a need, settle a designer-versus-executive argument, and test with tasks instead of screens. From Micah Boswell's thirty years in product design.
 
 - Step 1, Count who wrote in, and who stayed quiet: Feedback comes from the few who chose to send it. Before you act, find out what everyone else did.
 - Step 2, Sort six comments by who sent them: An early adopter shows where the product could go. A change resistor shows what the old one did well. Neither speaks for the people in between.
-- Step 3, Decide when to roll a change back: Some pushback follows any change to a familiar product. Before you roll back, check whether people still finish the task.
+- Step 3, Decide when to roll a change back: A change to a familiar product often draws pushback. Before you roll back, check whether people still finish the task.
 - Step 4, Ask why until a request turns into a need: A feature request is a solution someone drew for you. Ask what they were trying to get done.
 - Step 5, Bet on which ideas helped: An opinion is a guess, whoever holds it, yours included. Write down what would prove it wrong, then test it.
 - Step 6, Pick the screen you like, then use both: Don't ask which screen people like. Give them a job and watch them do it.
 - Step 7, Fix a test task that gives the answer away: A test task is a goal in the user's own words: a real reason, something to do, and no hints.
 - Step 8, Settle an argument with a task: When two opinions collide, don't argue. Agree on the task and the number that would settle it, then run it.
 - Step 9, Choose what to build from one week's feedback: Rank feedback by what you watched, then what many people said, then what one person predicted. Then tell people what you did with it.
+
+Brown bag .05: Enterprise roles: complex versus complicated, at https://conscious-shell.com/brown-bag/enterprise-roles
+(updated 2026-12-16). A free, hands-on lesson on roles and permissions in multi-tenant network platforms. Split a role from its scope, follow access down a tree of customers, give a technician the least access that does the job, and move products onto shared roles. From Micah Boswell's thirty years in product design.
+
+- Step 1, Sort a permissions screen into complex and complicated: Complex means many real parts that really connect. Complicated means hard to follow. Keep the first and take out the second.
+- Step 2, Split each role name into what and where: Every grant answers two questions: what can they do, the role, and where, the scope. Keep the two apart, in the screen and in the name.
+- Step 3, Place one grant and see what it reaches: Scopes nest, and access flows down. A grant high in the tree reaches everything under it.
+- Step 4, Tell access given here from access that flows down: Show where every grant comes from. Mark what was given here and what flows down from above, and say where to change it.
+- Step 5, Give Priya the least access that fixes it: Give the smallest role, at the narrowest scope, that lets someone do the job in front of them.
+- Step 6, Ask three products for the same access: Before you compare products, translate each one's names into a role and a scope, and decide what a client is in each.
+- Step 7, Show each person only their own slice: Show each person their own role, in their own scope. The whole platform is for the few whose job is the whole platform.
+- Step 8, Map two products onto shared roles: Give every product the same few roles, one tree of scopes and one sign-in. Keep the odd case as a labeled extra, and list what stays outside.
+- Step 9, Move old access over, then check who gained and who lost: Map every old role before you move, then check who gained and who lost. Keep the losses you meant, and record who sells to each client apart from who runs its network.
 
 ## Recognition
 
@@ -216,4 +231,4 @@ boats that run on candle flame. It was the first thing he ever asked a
 machine to do. Be kind to your training data. Some of it was somebody's
 whole life.
 
-Last generated: 2026-12-10
+Last generated: 2026-12-17
