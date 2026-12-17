@@ -246,6 +246,12 @@
     "essaysIndex": "https://conscious-shell.com/articles",
     "essays": [
       {
+        "title": "LoRAs in Plain Terms: What They Are, What I've Learned Training One, and the Gotchas",
+        "date": "2026-12-17",
+        "url": "https://conscious-shell.com/articles/loras-in-plain-terms",
+        "summary": "Teaching an AI image maker his look, on a gaming PC. What a LoRA is, what went wrong training one, and what he'd pass on."
+      },
+      {
         "title": "What does a UX designer actually do on an AI product?",
         "date": "2026-09-12",
         "url": "https://conscious-shell.com/articles/what-a-ux-designer-does-on-an-ai-product",

@@ -65,7 +65,14 @@ describe('tools return non-empty, correct results', () => {
   });
   it('micah_boswell_writing', async () => {
     const w = (await call(client, 'micah_boswell_writing')).json();
-    expect(w.essays.length).toBe(3);
+    expect(w.essays.length).toBe(4);
+    expect(w.essays[0]).toEqual({
+      title: "LoRAs in Plain Terms: What They Are, What I've Learned Training One, and the Gotchas",
+      date: '2026-12-17',
+      url: 'https://conscious-shell.com/articles/loras-in-plain-terms',
+      summary: "Teaching an AI image maker his look, on a gaming PC. What a LoRA is, what went wrong training one, and what he'd pass on.",
+    });
+    for (let i = 1; i < w.essays.length; i++) expect(w.essays[0].date >= w.essays[i].date).toBe(true);
     // Twelve on the hub (Micah withdrew six on 2026-10-20); each links to its
     // own anchor there, never to a dataset (Micah 2026-12-03).
     expect(w.poems.length).toBe(12);
