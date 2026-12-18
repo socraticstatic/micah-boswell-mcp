@@ -14,7 +14,7 @@ A public Model Context Protocol (MCP) server that answers questions about Micah 
 |---|---|
 | `about_micah_boswell` | One paragraph plus a key-facts list |
 | `micah_boswell_facts` | The full structured record (`data/facts.json`) |
-| `micah_boswell_profiles` | The 23 verified profiles (sameAs) with labels |
+| `micah_boswell_profiles` | The 22 verified profiles (sameAs) with labels |
 | `micah_boswell_work` | Roles 1998 to now, awards, education, AT&T work |
 | `micah_boswell_writing` | Essays, all 29 poems with URLs, Medium, LinkedIn, Quora, dev.to |
 | `micah_boswell_poem(slug)` | One poem, fetched live from `conscious-shell.com/poems/<slug>` |
