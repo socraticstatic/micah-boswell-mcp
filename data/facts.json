@@ -2,7 +2,7 @@
   "name": "Micah Boswell",
   "canonicalUrl": "https://micahboswell.design/",
   "portfolioUrl": "https://conscious-shell.com/",
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-20",
   "sources": [
     "https://micahboswell.design/llms.txt",
     "https://micahboswell.design/llms-full.txt",
@@ -395,6 +395,11 @@
     "decks": "https://speakerdeck.com/micahboswell"
   },
   "sideProjects": [
+    {
+      "name": "chart-color-audit",
+      "url": "https://claude.ai/directory/connectors/chart-color-audit",
+      "description": "Open-source color-blind safety and contrast checker for chart palettes, on npm and the official MCP Registry. Published in Claude's connector directory."
+    },
     {
       "name": "LoRA Helper",
       "url": "https://x.ai/bot/aTrc8Y0g5WlTgAKE6cHW1",
