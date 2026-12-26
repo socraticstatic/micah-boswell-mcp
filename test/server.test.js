@@ -7,7 +7,10 @@ import { InMemoryTransport } from '@modelcontextprotocol/sdk/inMemory.js';
 import { buildServer, TOOL_NAMES } from '../lib/server.js';
 import { fetchPoem, extractJsonLd } from '../lib/poem.js';
 import { createDevServer } from '../scripts/dev.mjs';
+import { loadContentRules } from '../scripts/lib/content-rules.mjs';
+import { sanitize } from '../scripts/sync-sources.mjs';
 
+const rules = loadContentRules();
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 async function connect() {
@@ -81,7 +84,7 @@ describe('tools return non-empty, correct results', () => {
     expect(w.poems.find((p) => p.slug === 'dreams').url).toBe('https://micahboswell.design/writing/poems#dreams');
     for (const p of w.poems) expect(p.url).toBe(`https://micahboswell.design/writing/poems#${p.slug}`);
     for (const t of ["I'll be your villain", 'Chosen Family', 'Sympathy', 'Push', 'Laugh', 'Witness']) expect(w.poems.map((p) => p.title)).not.toContain(t);
-    for (const t of []) expect(w.poems.map((p) => p.title)).not.toContain(t);
+    for (const t of rules?.privatePoems ?? []) expect(w.poems.map((p) => p.title)).not.toContain(t);
     expect(w.medium.profile).toBe('https://medium.com/@micahboswell');
   });
   it('micah_boswell_photography respects limit', async () => {
@@ -212,7 +215,6 @@ describe('HTTP transport (api/mcp.js through the dev server)', () => {
 });
 
 describe('content rules', () => {
-  const FORBIDDEN = [];
   const files = [];
   const walk = (dir) => {
     for (const e of readdirSync(path.join(ROOT, dir), { withFileTypes: true })) {
@@ -223,11 +225,15 @@ describe('content rules', () => {
   for (const dir of ['data', 'public', 'lib', 'api']) walk(dir);
   files.push('README.md', 'package.json', 'vercel.json');
 
-  it('forbidden strings are absent from bundled data, landing page, and code', () => {
+  // The list is private; CI has no copy, so this runs where the canon is.
+  it.skipIf(!rules)('forbidden strings are absent from bundled data, landing page, and code', () => {
     for (const f of files) {
       const body = readFileSync(path.join(ROOT, f), 'utf8');
-      for (const re of FORBIDDEN) expect(body, `${f} matches ${re}`).not.toMatch(re);
+      for (const re of rules.forbidden) expect(body, `${f} matches a content rule`).not.toMatch(re);
     }
+  });
+  it('sanitize drops a list item with its indented lines when any of them matches', () => {
+    expect(sanitize('- keep\n  more\n- drop\n  secret line\n- last', [/secret/i])).toBe('- keep\n  more\n- last');
   });
   it('links no dataset and offers no bulk download of his work (Micah 2026-12-03)', () => {
     for (const f of files) {
