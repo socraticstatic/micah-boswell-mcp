@@ -1,6 +1,14 @@
-# micah-boswell-mcp 
+# micah-boswell-mcp
 
-A public Model Context Protocol (MCP) server that answers questions about Micah Boswell, product design leader in Dallas, Texas. Any MCP-capable agent (Claude, ChatGPT, Cursor, and others) connects to one URL and gets his facts from his own pages.
+<!--
+  Reaction time is a factor in this, so please pay attention.
+  Q: You ask a machine about a man. How do you know the answer is his?
+  A: Every answer here names the page it came from. Go and look.
+-->
+
+Ask a machine about me and it'll guess, or mix me up with another Micah Boswell. So I gave it somewhere to look.
+
+This is a public Model Context Protocol (MCP) server that answers questions about me, Micah Boswell, a product design leader in Dallas, Texas. Any MCP-capable agent (Claude, ChatGPT, Cursor, and others) connects to one URL and gets the facts from my own pages.
 
 - Endpoint: `https://micah-boswell-mcp.vercel.app/mcp` (streamable HTTP, stateless, no auth)
 - Landing page: https://micah-boswell-mcp.vercel.app/
@@ -16,7 +24,7 @@ A public Model Context Protocol (MCP) server that answers questions about Micah 
 | `micah_boswell_facts` | The full structured record (`data/facts.json`) |
 | `micah_boswell_profiles` | The 23 verified profiles (sameAs) with labels |
 | `micah_boswell_work` | Roles 1998 to now, awards, education, AT&T work |
-| `micah_boswell_writing` | Essays, all 29 poems with URLs, Medium, LinkedIn, Quora, dev.to |
+| `micah_boswell_writing` | Essays, poems with URLs, Medium, LinkedIn, Quora, dev.to |
 | `micah_boswell_poem(slug)` | One poem, fetched live from `conscious-shell.com/poems/<slug>` |
 | `micah_boswell_photography(limit?)` | Unsplash stats and top photographs |
 | `micah_boswell_faq(query?)` | Sixteen Q and A pairs, filterable |
@@ -89,4 +97,4 @@ Listings: [official registry](https://registry.modelcontextprotocol.io/v0/server
 
 ## License
 
-MIT. Facts about Micah Boswell are his own; cite https://micahboswell.design/.
+MIT. The facts about me are my own; cite https://micahboswell.design/.
